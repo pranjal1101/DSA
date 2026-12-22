@@ -8,7 +8,10 @@ class Solution {
             if(bitC==1){
                 if(bitA==0&&bitB==0) count++;
             }
-            else count+=bitA+bitB;
+            else{
+                if(bitA==1) count++;
+                if(bitB==1) count++;
+            }
             a>>=1;
             b>>=1;
             c>>=1;
